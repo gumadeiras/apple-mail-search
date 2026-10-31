@@ -43,7 +43,7 @@
     "chalk": "^4.1.2",
     "cli-table3": "^0.6.5",
     "commander": "^14.0.2",
-    "mailparser": "^3.9.28"
+    "mailparser": "^3.9.47"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",

@@ -10,6 +10,7 @@
 ### Fixes
 
 - Fixed the legacy Bash installer to download from the repository's `main` branch and fail cleanly on HTTP errors; its smaller command set is now documented separately from the full Node CLI.
+- Fixed known security advisories in message parsing by updating `mailparser` to 3.9.47, which uses a patched `nodemailer`.
 
 ## 1.2.1 - 2026-09-19
 
